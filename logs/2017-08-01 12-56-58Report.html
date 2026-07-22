@@ -1,0 +1,252 @@
+<title>QuickTest Professional Report</title>
+<!--<link rel="stylesheet" type="text/css" href="E:\QTP_Result\PResults.css">-->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<script>
+function show(c_Str) {
+		if (document.all(c_Str).style.display == 'none') {
+			document.all(c_Str).style.display = 'block';
+		} else {
+			document.all(c_Str).style.display = 'none';
+		}
+	}
+</script>
+ <style type="text/css">
+        
+    .hl_qt  { color: white; font-size: 24pt; font-family: Mic Shell Dlg; background-color: #666; text-align: center; padding: 0px 3px 3px }
+    .hl0
+     { color: #f03; font-weight: bold; font-size: 18pt; font-family: Mic Shell Dlg; text-align: center; padding: 2px 3px; border-bottom: 3px dotted #f03 }
+    .hl0_name { color: #f03; font-weight: normal; font-size: 18pt; font-family: Mic Shell Dlg; text-align: center; padding: 2px 3px; border-bottom: 3px dotted #f03 }
+    .hl1
+    {
+        COLOR: #669;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: bold
+    }
+    .hl2
+    {
+        COLOR: #669;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 13pt;
+        FONT-WEIGHT: bold
+    }
+    .hl3 { color: #666; font-weight: bold; font-size: 10pt; font-family: Mic Shell Dlg; height: 28px }
+    .hl1name
+    {
+        COLOR: #669;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: normal
+    }
+    .bg_yellow
+    {
+        BACKGROUND-COLOR: #fc0
+    }
+    .bg_gray_eee
+    {
+        BACKGROUND-COLOR: #eee
+    }
+    .bg_gray_ccc { background-color: #ccc }
+    .bg_gray_999 { background-color: #999 }
+    .bg_midblue
+    {
+        BACKGROUND-COLOR: #99c
+    }
+    .bg_ligtblue
+    {
+        BACKGROUND-COLOR: #ccf
+    }
+    .bg_darkblue
+    {
+        BACKGROUND-COLOR: #669
+    }
+    .text
+     { font-size: 10pt; font-family: Mic Shell Dlg }
+    .text_small
+    {
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 8pt
+    }
+    .text_pitzi
+    {
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 6.5pt
+    }
+    .text_bold
+    {
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-WEIGHT: bold
+    }
+
+
+    .Failed
+    {
+        COLOR: #f03;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    .FailedLow
+    {
+        COLOR: #f03;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;    
+    }
+
+    .FailedHigh
+    {
+        COLOR: #f03;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: bold
+    }
+    .Passed
+    {
+        COLOR: #096;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    .PassedHigh
+    {
+        COLOR: #096;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: bold
+    }
+
+    .Done
+    {
+        COLOR: #999;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    .DoneHigh
+     { color: #999; font-weight: bold; font-size: 16pt; font-family: Mic Shell Dlg }
+    .Information
+    {
+        COLOR: #999;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    .InformationHigh
+    {
+        COLOR: #999;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: bold
+    }
+    .Warning
+    {
+        COLOR: #f96;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    .WarningHigh
+    {
+        COLOR: #f96;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 16pt;
+        FONT-WEIGHT: bold
+    }
+    .tablehl
+    {
+        BACKGROUND-COLOR: #eee;
+        COLOR: #669;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold;
+        LINE-HEIGHT: 14pt
+    }
+    A
+    {
+        COLOR: #33f;
+        FONT-FAMILY: Mic Shell Dlg
+    }
+    A:hover
+    {
+        COLOR: #f03;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-WEIGHT: bold
+    }
+    .Condition
+    {
+        COLOR: #333399;
+        FONT-FAMILY: Mic Shell Dlg;
+        FONT-SIZE: 10pt;
+        FONT-WEIGHT: bold
+    }
+    body { font-family: Mic Shell Dlg }
+
+
+    .tooltiptitle{COLOR: #FFFFFF; TEXT-DECORATION: none; CURSOR: Default; font-family: arial; font-weight: bold; font-size: 8pt}
+    .tooltipcontent{COLOR: #000000; TEXT-DECORATION: none; CURSOR: Default; font-family: arial; font-size: 8pt}
+
+    #ToolTip{position:absolute; width: 100px; top: 0px; left: 0px; z-index:4; visibility:hidden;}
+    .brake { font-size: 1px; font-family: Mic Shell Dlg; background-color: #366; border-top: 15px solid white; border-bottom: 15px solid white; width: 100%; height: 35px }
+    .iteration_border { padding-top: 5px; padding-bottom: 5px; padding-left: 10px; border-top: 3px solid #999; border-bottom: 3px solid #999; border-left: 3px solid #999 }
+    .iteration_head { color: white; font-weight: bold; font-size: 12px; font-family: Mic Shell Dlg; background-color: #999; text-align: center; padding: 3px 3px 1px }
+    .action_border  { padding-top: 5px; padding-bottom: 5px; padding-left: 10px; border-top: 3px solid #ccc; border-bottom: 3px solid #ccc; border-left: 3px solid #ccc }
+    .action_head  { color: black; font-weight: bold; font-size: 16px; font-family: Mic Shell Dlg; background-color: #ccc; text-align: center; padding: 3px 3px 1px }
+    .table_frame { padding: 3px; border: solid 1px #669 }
+    .table_hl   { color: #669; font-weight: bold; font-size: 10pt; line-height: 14pt; font-family: Microsoft YaHei; padding-right: 2px; padding-left: 2px; border-top: 1px solid #669; border-bottom: 1px solid #669 }
+    .table_cell  { vertical-align: top; padding: 3px; border-bottom: 1px solid #eee; overflow: visible }
+    p { font-size: 8pt; font-family: Mic Shell Dlg }
+    td { font-size: 10pt; font-family: Microsoft YaHei }
+    ul { font-size: 8pt; font-family: Mic Shell Dlg }
+ 
+ </style>
+<center>
+    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tbody><tr>
+            <td class="hl_qt">
+                <div align="center"><span class="hl_qt">Selenium Auto Report</span>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="hl0">
+                <p><span class="hl0"><b>#SummaryReport</b></span>
+                </p>
+            </td>
+        </tr>
+    </tbody></table>
+    <br>
+    <table width="100%" cellspacing="0" cellpadding="0">
+     <tr>
+         <table width="100%" border="1" cellspacing="0" cellpadding="0">
+                <tbody>
+                <tr>
+                    <td colspan="4">
+                        <table width="100%" cellspacing="0" cellpadding="0">
+                            <tbody><tr>
+                                <td class="action_head">本次运行测试详细报告</td>
+                            </tr>
+                            <tr>
+                                <td class="action_border">
+                                    <table width="100%" border="1" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                        <tr>
+                                            <td class="table_hl" width="15%">用例编号</td>
+                                            <td class="table_hl" width="15%">用例描述</td>
+                                            <td class="table_hl" width="10%">预期结果</td>
+                                            <td class="table_hl" width="10%">实际结果</td>
+                                            <td class="table_hl" width="30%">详细步骤</td>
+                                            <td class="table_hl" width="10%">操作时间</td>
+                                        </tr>
+                                        <tr><td class="table_hl" width="15%">E_testcase_0001</td><td class="table_hl" width="15%">登录交易所后台</td><td class="table_hl" width="10%">Fail</td><td class="table_hl" width="10%">FAIL</td><td class="table_hl" width="30%"><div  onclick = show("a1")>[+]点击查看</div><div id=a1 style="display:none"><li>Ts_001 >> 输入用户名  >> admin1 </li><li>Ts_002 >> 输入密码  >> 1234qwer </li><li>Ts_003 >> 输入验证码  >> 11 </li><li>Ts_004 >> 点击登录按钮  >>  </li><li>Ts_005 >> 检查点  >> Fail </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr><tr><td class="table_hl" width="15%">E_testcase_0001</td><td class="table_hl" width="15%">登录交易所后台</td><td class="table_hl" width="10%">Fail</td><td class="table_hl" width="10%">FAIL</td><td class="table_hl" width="30%"><div  onclick = show("a2")>[+]点击查看</div><div id=a2 style="display:none"><li>Ts_001 >> 输入用户名  >> admin2 </li><li>Ts_002 >> 输入密码  >> 123qwe </li><li>Ts_003 >> 输入验证码  >> 2223 </li><li>Ts_004 >> 点击登录按钮  >>  </li><li>Ts_005 >> 检查点  >> Fail </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr><tr><td class="table_hl" width="15%">E_testcase_0001</td><td class="table_hl" width="15%">登录交易所后台</td><td class="table_hl" width="10%">Fail</td><td class="table_hl" width="10%">FAIL</td><td class="table_hl" width="30%"><div  onclick = show("a3")>[+]点击查看</div><div id=a3 style="display:none"><li>Ts_001 >> 输入用户名  >> admin3 </li><li>Ts_002 >> 输入密码  >> 123456 </li><li>Ts_003 >> 输入验证码  >> asdws </li><li>Ts_004 >> 点击登录按钮  >>  </li><li>Ts_005 >> 检查点  >> Fail </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr><tr><td class="table_hl" width="15%">E_testcase_0001</td><td class="table_hl" width="15%">登录交易所后台</td><td class="table_hl" width="10%">PASS</td><td class="table_hl" width="10%">PASS</td><td class="table_hl" width="30%"><div  onclick = show("a4")>[+]点击查看</div><div id=a4 style="display:none"><li>Ts_001 >> 输入用户名  >> admincw </li><li>Ts_002 >> 输入密码  >> 1234Qwer </li><li>Ts_003 >> 输入验证码  >> iu983 </li><li>Ts_004 >> 点击登录按钮  >>  </li><li>Ts_005 >> 检查点  >> PASS </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr><tr><td class="table_hl" width="15%">E_testcase_0003</td><td class="table_hl" width="15%">客户查询</td><td class="table_hl" width="10%">PASS</td><td class="table_hl" width="10%"></td><td class="table_hl" width="30%"><div  onclick = show("a5")>[+]点击查看</div><div id=a5 style="display:none"><li>Ts_001 >> 点击客户管理标签  >>  </li><li>Ts_002 >> 点击客户维护标签  >>  </li><li>Ts_003 >> 客户查询  >>  </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr><tr><td class="table_hl" width="15%">E_testcase_0002</td><td class="table_hl" width="15%">添加客户</td><td class="table_hl" width="10%">PASS</td><td class="table_hl" width="10%">PASS</td><td class="table_hl" width="30%"><div  onclick = show("a6")>[+]点击查看</div><div id=a6 style="display:none"><li>Ts_001 >> 点击客户管理标签  >>  </li><li>Ts_002 >> 点击客户维护标签  >>  </li><li>Ts_003 >> 点击添加按钮  >>  </li><li>Ts_004 >> 所属会员下拉列表  >> 009 </li><li>Ts_005 >> 所属机构下拉列表  >>  </li><li>Ts_006 >> 交易账号  >> 100000000012 </li><li>Ts_007 >> 客户名称  >> 009100000000012 </li><li>Ts_008 >> FATCA客户分类下拉列表  >> 2 </li><li>Ts_009 >> 证件类型下拉列表  >> 1 </li><li>Ts_010 >> 证件号码  >> jigou100000000012 </li><li>Ts_011 >> 联系电话  >> 13833333322 </li><li>Ts_012 >> 传真机号  >> 022-54327890 </li><li>Ts_013 >> 邮政编码  >> 300300 </li><li>Ts_014 >> 电子邮箱  >> 300300@qq.com </li><li>Ts_015 >> 通讯地址  >> 天津河西 </li><li>Ts_016 >> 省份下拉列表  >> 0 </li><li>Ts_017 >> 城市下拉列表  >> 2 </li><li>Ts_018 >> 区/县  >> 广州市 </li><li>Ts_019 >> 交易密码  >> 123456 </li><li>Ts_020 >> 交易密码确认  >> 123456 </li><li>Ts_021 >> 电话密码  >> 123456 </li><li>Ts_022 >> 电话密码确认  >> 123456 </li><li>Ts_023 >> 添加  >> 123456 </li><li>Ts_024 >> 检查点  >> PASS </li></div></td><td class="table_hl" width="10%">2017-07-26</td></tr>
+                                    </tbody></table>
+                                </td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                 </tr>
+                </tbody>
+         </table>
+     </tr>
+    </table>     
+</center>

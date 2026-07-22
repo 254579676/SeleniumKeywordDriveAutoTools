@@ -1,0 +1,88 @@
+1、系统记录表
+system_itmes
+
+sys_id  		自增长
+sys_name		系统名称
+sys_version		系统版本号
+sys_updatetime		最后更新时间
+sys_updatecomments	变更内容
+
+2、用户表
+
+user
+
+user_id			用户id
+user_name		用户名称
+user_pass		用户密码
+user_createtime		创建时间
+
+
+3、页面
+page_sys_id		系统Id
+page_id			页面id
+page_cname		中文名称
+
+4、对象库
+page_objects
+
+page_objects_id		对象库id
+page_id			页面id
+page_object		页面控件英文名称
+page_control_type	控件类型描述
+page_find_element_by	查找方法
+page_expression		查找表达式
+page_updatetime		最后更新时间
+user_id			用户id
+
+5、测试用例
+testSuites
+
+ts_sys_id 		系统Id
+ts_id 			测试用例id 自增
+ts_name			测试用例名称
+ts_createtime		创建时间
+
+6、详细步骤
+tstep_ts_id 		测试用例id 
+tstep_id		测试步骤id
+tstep_description	测试步骤描述
+tstep_page_objects_id	操作对象库id
+user_id			用户id
+createtime		创建时间
+
+7、测试数据
+td_id			自增长Id
+td_ts_id 		测试用例id
+td_group_id		参数组id(1个用例可以多个参数组run)
+td_keyword		详细步骤的关键字
+td_values		测试数据
+user_id			用户id
+createtime		创建时间
+
+8、测试计划
+tp_id
+tp_ts_id
+createtime
+
+9、测试结果记录
+
+自增Id
+系统编号
+系统名称
+版本编号
+
+操作人员
+
+测试用例id
+测试用例名称
+
+测试详细步骤id
+测试详细步骤描述
+测试操作对象名称
+测试操作对象数据
+测试结果：pass faild
+操作结果：run  Norun
+运行时间
+
+
+
